@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Streamify</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar">
+
+            <h2>🎵 Streamify</h2>
+
+            <ul id="menu">
+                <li onclick="showSection('home',this)" class="active">Home</li>
+                <li onclick="showSection('playlists',this)">Top Playlists</li>
+                <li onclick="showSection('singers',this)">Singer Profiles</li>
+                <li onclick="showSection('friends',this)">Friends</li>
+                <li onclick="showSection('reels',this)">Reels</li>
+                <li onclick="showSection('categorySongs',this)">Category Songs</li>
+            </ul>
+
+        </div>
+
+
+        <!-- MAIN -->
+
+        <div class="main">
+
+            <!-- HOME -->
+
+            <div id="home">
+
+                <h1>Trending Music</h1>
+
+                <div class="cards">
+
+                    <div class="card" onclick="showCategorySongs('trending', 'Trending Hits')">
+                        <img src="https://images.unsplash.com/photo-1493225255756-d9584f8606e9?q=80&w=400&h=400&fit=crop"
+                            alt="Arijit Singh">
+                        <h3>Trending Hits</h3>
+                        <p>Arijit Singh & More</p>
+                    </div>
+
+                    <div class="card" onclick="showCategorySongs('hindi', 'Bollywood Trends')">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=400&h=400&fit=crop"
+                            alt="Shreya Ghoshal">
+                        <h3>Bollywood Trends</h3>
+                        <p>Hindi Top 50</p>
+                    </div>
+
+                    <div class="card" onclick="showCategorySongs('telugu', 'Tollywood Top')">
+                        <img src="https://images.unsplash.com/photo-1514525253361-bee8a18744ad?q=80&w=400&h=400&fit=crop"
+                            alt="Sid Sriram">
+                        <h3>Tollywood Top</h3>
+                        <p>Telugu Latest</p>
+                    </div>
+
+                </div>
+
+                <h1 class="section-title">Moods & Genres</h1>
+                <div class="cards">
+                    <div class="card" onclick="showCategorySongs('romantic', 'Romantic Melodies')">
+                        <img src="https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?q=80&w=400&h=400&fit=crop"
+                            alt="Romantic">
+                        <h3>Romantic</h3>
+                        <p>Feel the love</p>
+                    </div>
+                    <div class="card" onclick="showCategorySongs('party', 'Party Anthems')">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=400&h=400&fit=crop"
+                            alt="Party">
+                        <h3>Party Hits</h3>
+                        <p>Dance all night</p>
+                    </div>
+                    <div class="card" onclick="showCategorySongs('workout', 'Workout Power')">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=400&h=400&fit=crop"
+                            alt="Workout">
+                        <h3>Workout</h3>
+                        <p>Stay motivated</p>
+                    </div>
+                    <div class="card" onclick="showCategorySongs('90s', '90s Nostalgia')">
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=400&h=400&fit=crop"
+                            alt="90s">
+                        <h3>90s Hits</h3>
+                        <p>Old is Gold</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- PLAYLISTS -->
+
+            <div id="playlists" class="hidden">
+
+                <h1>Top Playlists</h1>
+
+                <div class="cards">
+                    <div class="cards">
+                        <div class="card" onclick="showCategorySongs('telugu', 'Telugu Hits')">
+                            <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=400&h=400&fit=crop"
+                                alt="Telugu Hits">
+                            <h4>Telugu Hits</h4>
+                        </div>
+                        <div class="card" onclick="showCategorySongs('hindi', 'Hindi Bollywood')">
+                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=400&h=400&fit=crop"
+                                alt="Hindi Bollywood">
+                            <h4>Hindi Bollywood</h4>
+                        </div>
+                        <div class="card" onclick="showCategorySongs('trending', 'Trending Mix')">
+                            <img src="https://images.unsplash.com/photo-1496293455970-f8581aae0e3c?q=80&w=400&h=400&fit=crop"
+                                alt="LoFi Chill">
+                            <h4>LoFi Chill</h4>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- SINGERS -->
+
+            <div id="singers" class="hidden">
+
+                <h1>Singer Profiles</h1>
+
+                <div class="cards">
+                    <div class="card" onclick="showCategorySongs('arijit', 'Arijit Singh Hits')">
+                        <img src="https://images.unsplash.com/photo-1493225255756-d9584f8606e9?q=80&w=400&h=400&fit=crop"
+                            alt="Arijit Singh">
+                        <h3>Arijit Singh</h3>
+                        <p>3 Songs</p>
+                    </div>
+
+                    <div class="card" onclick="showCategorySongs('shreya', 'Shreya Ghoshal Hits')">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=400&h=400&fit=crop"
+                            alt="Shreya Ghoshal">
+                        <h3>Shreya Ghoshal</h3>
+                        <p>2 Songs</p>
+                    </div>
+
+                    <div class="card" onclick="showCategorySongs('sid', 'Sid Sriram Hits')">
+                        <img src="https://images.unsplash.com/photo-1514525253361-bee8a18744ad?q=80&w=400&h=400&fit=crop"
+                            alt="Sid Sriram">
+                        <h3>Sid Sriram</h3>
+                        <p>2 Songs</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CATEGORY SONGS -->
+            <div id="categorySongs" class="hidden">
+                <div class="categoryContent">
+                    <button class="back-btn" onclick="showSection('playlists')">← Back to Playlists</button>
+                    <h1 id="categoryTitle"></h1>
+                    <div class="song-list" id="songList">
+                        <!-- Songs for the selected category will be loaded dynamically -->
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- FRIENDS -->
+
+        <div id="friends" class="hidden">
+
+            <h1>Friends</h1>
+
+            <div class="friendsActions">
+                <input id="friendName" placeholder="Friend name">
+                <button onclick="addFriend()">Add Friend</button>
+                <button id="syncBtn" class="premium-btn" onclick="syncMusic()">🎵 Sync Music</button>
+            </div>
+
+            <div id="syncStatus" class="hidden">
+                <p>Syncing with <strong>user</strong>... 🎧</p>
+                <div class="sync-wave"><span></span><span></span><span></span></div>
+            </div>
+
+            <ul id="friendList"></ul>
+
+        </div>
+
+
+        <!-- REELS -->
+
+        <div id="reels" class="hidden">
+
+            <h1>Reels</h1>
+
+            <input type="file" id="uploadReel" accept="video/*">
+
+            <div class="reelsContainer" id="reelsFeed">
+
+                <div class="reel">
+
+                    <video src="video1.mp4" muted loop></video>
+
+                    <div class="heart">❤️</div>
+
+                    <div class="views">👁 0</div>
+
+                    <div class="reelActions">
+
+                        <button onclick="likeReel(this)">❤️ <span>0</span></button>
+                        <button onclick="commentReel(this)">💬</button>
+                        <button onclick="shareReel()">📤</button>
+                        <button onclick="bookmarkReel(this)">🔖</button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="reel">
+
+                    <video src="video2.mp4" muted loop></video>
+
+                    <div class="heart">❤️</div>
+
+                    <div class="views">👁 0</div>
+
+                    <div class="reelActions">
+
+                        <button onclick="likeReel(this)">❤️ <span>0</span></button>
+                        <button onclick="commentReel(this)">💬</button>
+                        <button onclick="shareReel()">📤</button>
+                        <button onclick="bookmarkReel(this)">🔖</button>
+
+                    </div>
+
+                </div>
+
+                <div class="reel">
+                    <video src="video3.mp4" muted loop></video>
+                    <div class="heart">❤️</div>
+                    <div class="views">👁 0</div>
+                    <div class="reelActions">
+                        <button onclick="likeReel(this)">❤️ <span>0</span></button>
+                        <button onclick="commentReel(this)">💬</button>
+                        <button onclick="shareReel()">📤</button>
+                        <button onclick="bookmarkReel(this)">🔖</button>
+                    </div>
+                </div>
+
+                <div class="reel">
+                    <video src="video4.mp4" muted loop></video>
+                    <div class="heart">❤️</div>
+                    <div class="views">👁 0</div>
+                    <div class="reelActions">
+                        <button onclick="likeReel(this)">❤️ <span>0</span></button>
+                        <button onclick="commentReel()">💬</button>
+                        <button onclick="shareReel()">📤</button>
+                        <button onclick="bookmarkReel(this)">🔖</button>
+                    </div>
+                </div>
+
+                <div class="reel">
+                    <video src="video5.mp4" muted loop></video>
+                    <div class="heart">❤️</div>
+                    <div class="views">👁 0</div>
+                    <div class="reelActions">
+                        <button onclick="likeReel(this)">❤️ <span>0</span></button>
+                        <button onclick="commentReel()">💬</button>
+                        <button onclick="shareReel()">📤</button>
+                        <button onclick="bookmarkReel(this)">🔖</button>
+                    </div>
+                </div>
+
+                <div class="reel">
+                    <video src="video6.mp4" muted loop></video>
+                    <div class="heart">❤️</div>
+                    <div class="views">👁 0</div>
+                    <div class="reelActions">
+                        <button onclick="likeReel(this)">❤️ <span>0</span></button>
+                        <button onclick="commentReel()">💬</button>
+                        <button onclick="shareReel()">📤</button>
+                        <button onclick="bookmarkReel(this)">🔖</button>
+                    </div>
+                </div>
+
+                <div class="reel">
+                    <video src="video7.mp4" muted loop></video>
+                    <div class="heart">❤️</div>
+                    <div class="views">👁 0</div>
+                    <div class="reelActions">
+                        <button onclick="likeReel(this)">❤️ <span>0</span></button>
+                        <button onclick="commentReel()">💬</button>
+                        <button onclick="shareReel()">📤</button>
+                        <button onclick="bookmarkReel(this)">🔖</button>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+    </div>
+
+
+    <!-- PLAYER -->
+
+    <div class="player">
+
+        <div class="nowPlayingInfo">
+            <p id="nowPlaying">Not Playing</p>
+        </div>
+
+        <div class="playerControls">
+            <button onclick="prevSong()">⏮</button>
+            <button onclick="togglePlay()" id="playPauseBtn">▶</button>
+            <button onclick="nextSong()">⏭</button>
+        </div>
+
+        <audio id="audio"></audio>
+
+    </div>
+
+    <!-- COMMENT MODAL -->
+    <div id="commentModal" class="hidden">
+        <div class="comment-overlay" onclick="closeComments()"></div>
+        <div class="comment-box">
+            <div class="comment-header">
+                <h3>Comments</h3>
+                <button onclick="closeComments()">&times;</button>
+            </div>
+            <div id="commentList" class="comment-list">
+                <!-- Comments injected via JS -->
+            </div>
+            <div class="comment-input-area">
+                <input type="text" id="commentField" placeholder="Add a comment..."
+                    onkeypress="if(event.key==='Enter') postComment()">
+                <button onclick="postComment()">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
